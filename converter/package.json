@@ -1,0 +1,22 @@
+{
+  "name": "react-to-wordpress-converter",
+  "version": "1.0.0",
+  "description": "Automated React to WordPress theme converter for AWS Lambda",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test-local.js",
+    "zip": "zip -r converter.zip . -x '*.git*' 'test-*' 'node_modules/*'"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.23.9",
+    "@babel/traverse": "^7.23.9",
+    "archiver": "^7.0.1",
+    "aws-sdk": "^2.1691.0",
+    "extract-zip": "^2.0.1",
+    "fs-extra": "^11.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
